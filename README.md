@@ -34,7 +34,7 @@ free API testing and credits that do not expire.
 ## Requirements
 
 - n8n 1.0 or later (Cloud or self-hosted), Node.js 18 or later for self-hosted.
-- A kwtSMS account (free test account, no papers): https://www.kwtsms.com/cportal/signup/
+- A kwtSMS account (free test account, no papers): https://www.kwtsms.com/cportal/signup/?utm_source=n8n&utm_medium=readme&utm_campaign=integrations
 
 ## Installation
 
