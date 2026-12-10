@@ -52,6 +52,8 @@ export function getErrorMessage(code: string): string {
 		ERR031: 'Message rejected: prohibited content detected',
 		ERR032: 'Message rejected: spam detected',
 		ERR033: 'No active coverage. Contact kwtSMS to activate.',
+		// 2026-12-10 10:21 +03: ERR037 added (live 2027-01-01), #466
+		ERR037: 'HTTPS required. Use https://www.kwtsms.com/API/ (HTTPS). Plain http is refused from 2027-01-01.',
 	};
 
 	return map[code] ?? `Unknown error (${code})`;
